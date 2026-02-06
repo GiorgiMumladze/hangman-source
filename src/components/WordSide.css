@@ -1,0 +1,244 @@
+.hangman-wordside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  row-gap: 30px;
+}
+
+.word-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  column-gap: 15px;
+}
+
+.word-letter {
+  font-size: 48px;
+  font-weight: bold;
+  border-bottom: 3px solid #333;
+  width: 40px;
+  text-align: center;
+  height: 60px;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 20px;
+}
+
+.keyboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 15px;
+}
+
+.keyboard-row {
+  display: flex;
+  flex-direction: row;
+  column-gap: 10px;
+}
+
+.keyboard-button {
+  padding: 10px 15px;
+  font-size: 24px;
+  font-weight: bold;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.keyboard-button:hover {
+  background-color: #ddd;
+}
+
+.play-again-button {
+  background-color: #dac633;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.play-again-button:hover {
+  background-color: #c4b130;
+}
+
+.game-control-buttons {
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+  align-items: center;
+}
+
+.exit-game-button {
+  padding: 10px 20px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.exit-game-button:hover {
+  background-color: #e04343;
+}
+
+.correct {
+  background-color: rgba(0, 128, 0, 0.384);
+  color: white;
+}
+
+.wrong {
+  background-color: rgba(255, 0, 0, 0.384);
+  color: white;
+}
+
+
+.game-result {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 10px;
+  color: white;
+}
+
+.game-result-buttons {
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+}
+
+.game-result-header {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.game-over-word {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.word-hint {
+  font-size: 16px;
+  padding: 20px;
+  background-color: rgba(187, 187, 187, 0.705);
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+
+
+
+@media (max-width: 1024px) {
+  .word-letter {
+    font-size: 38px;
+    width: 34px;
+    height: 50px;
+  }
+
+  .keyboard-button {
+    font-size: 20px;
+    padding: 8px 12px;
+  }
+
+  .game-result-header {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hangman-wordside {
+    row-gap: 20px;
+  }
+
+  .word-container {
+    column-gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .word-letter {
+    font-size: 32px;
+    width: 30px;
+    height: 45px;
+  }
+
+  .keyboard-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 10px;
+  }
+
+  .keyboard-button {
+    font-size: 18px;
+    padding: 8px 10px;
+  }
+
+  .game-control-buttons {
+    flex-direction: column;
+    row-gap: 15px;
+  }
+
+  .game-result {
+    width: 90%;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .word-letter {
+    font-size: 24px;
+    width: 24px;
+    height: 36px;
+  }
+
+  .keyboard-button {
+    font-size: 16px;
+    padding: 6px 8px;
+  }
+
+  .play-again-button,
+  .exit-game-button {
+    font-size: 16px;
+    padding: 8px 14px;
+  }
+
+  .game-result-header {
+    font-size: 22px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .word-letter {
+    font-size: 20px;
+    width: 20px;
+    height: 30px;
+  }
+
+  .keyboard-button {
+    font-size: 14px;
+    padding: 5px 6px;
+  }
+}
